@@ -1,0 +1,671 @@
+/* ==========================================================================
+   1. GLOBAL STYLES & RESET
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Smooth Scroll Effect pure page par lagane ke liye */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Links Layout Fix */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #febd69; /* Amazon Orange Gold Hover Effect */
+}
+
+/* About Section Animation Box */
+.about-boutique-section {
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+body {
+    background-color: #eaeded; /* Amazon background grey */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Footer ko hamesha screen ke bottom mein push karega */
+}
+
+/* ==========================================================================
+   2. HEADER / NAVBAR
+   ========================================================================== */
+header {
+    background-color: #131921; /* Amazon Dark Blue/Black */
+    padding: 15px 0;
+    width: 100%;
+}
+
+.navbar-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    color: #febd69; /* Amazon Orange */
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #febd69;
+}
+
+/* CART ICON (Top Corner mein Fixed) */
+.cart-icon {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #232f3e;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    z-index: 1000;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* ==========================================================================
+   3. MAIN CONTENT WRAPPER & HERO HERO CARD
+   ========================================================================== */
+.content-wrapper {
+    flex: 1; 
+    max-width: 1300px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 20px;
+}
+
+.hero-section {
+    margin-bottom: 40px;
+}
+
+.welcome-card {
+    background: white;
+    padding: 30px;
+    border-radius: 4px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.welcome-card h1 {
+    font-size: 32px;
+    color: #232f3e;
+    margin-bottom: 15px;
+}
+
+.info-text p {
+    font-size: 16px;
+    color: #555;
+    margin: 5px 0;
+}
+
+/* ==========================================================================
+   4. PRODUCT GRID SYSTEM (3 Columns Setup)
+   ========================================================================== */
+.section-title {
+    font-size: 26px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    text-align: center;
+    color: #232f3e;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Desktop par ek line mein 3 items */
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.product-card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Images Auto-Crop & Alignment Box */
+.img-container img {
+    width: 100%;
+    height: 380px; /* Sabhi images ek barabar unchai ki dikhengi */
+    object-fit: cover; /* Images stretch nahi hongi, perfectly crop ho jaengi */
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 16px;
+    color: #111;
+    margin: 10px 0;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #B12704;
+    margin: 8px 0;
+}
+
+.product-buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+    justify-content: center;
+}
+
+.product-buttons button {
+    flex: 1;
+    padding: 10px 5px;
+    font-weight: 600;
+    border-radius: 20px;
+    cursor: pointer;
+    border: none;
+    font-size: 13px;
+    transition: 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+.product-buttons button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.25);
+}
+
+.product-buttons button:active {
+    transform: translateY(1px);
+    box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.btn-add-to-cart {
+    background: linear-gradient(to bottom, #fff0ac, #ffd814);
+    color: #111;
+    border: 1px solid #fcd200;
+}
+
+.btn-add-to-cart:hover { background: #f7ca00; }
+
+.btn-buy-now {
+    background: linear-gradient(to bottom, #ffba43, #ffa41c);
+    color: #111;
+    border: 1px solid #ff8f00;
+}
+
+.btn-buy-now:hover { background: #fa8900; }
+
+/* ==========================================================================
+   5. CART SIDEBAR LAYOUT
+   ========================================================================== */
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -400px; /* Shuru mein screen se bahar rahega */
+    width: 350px;
+    height: 100%;
+    background: white;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.15);
+    transition: 0.3s ease-in-out;
+    z-index: 1500;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.cart-sidebar.open {
+    right: 0; /* JS open class lagne par slide-in hoga */
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 15px;
+}
+
+.cart-header h2 { margin: 0; font-size: 22px; }
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #555;
+}
+
+#cart-items {
+    flex-grow: 1;
+    overflow-y: auto;
+    margin-top: 20px;
+}
+
+.cart-footer {
+    border-top: 2px solid #eee;
+    padding-top: 15px;
+}
+
+.checkout-btn {
+    background: #ffd814;
+    border: 1px solid #fcd200;
+    color: #0f1111;
+    width: 100%;
+    padding: 12px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: 0.2s;
+}
+
+.checkout-btn:hover { background: #f7ca00; }
+
+/* ==========================================================================
+   6. CHECKOUT SCREEN / FORM MODAL POP-UP
+   ========================================================================== */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #ffffff !important;
+    padding: 25px 30px !important;
+    border-radius: 12px !important;
+    width: 90% !important;
+    max-width: 420px !important; 
+    box-sizing: border-box !important;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3) !important;
+    position: relative;
+    text-align: center;
+}
+
+.close-modal {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #aaa;
+}
+
+.close-modal:hover { color: black; }
+
+/* Modal Order Form Fields */
+.form-input {
+    width: 100% !important;
+    background-color: #ffffff !important;
+    color: #333333 !important;
+    padding: 12px 15px !important;
+    margin-bottom: 12px !important;
+    border: 1px solid #cccccc !important;
+    border-radius: 6px !important;
+    box-sizing: border-box !important;
+    font-size: 14px !important;
+    display: block !important;
+}
+
+.form-input:focus {
+    border-color: #ffd814 !important;
+    outline: none !important;
+    box-shadow: 0 0 5px rgba(255, 216, 20, 0.5) !important;
+}
+
+.form-row {
+    display: flex !important;
+    justify-content: space-between !important;
+    gap: 12px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    margin-bottom: 15px !important;
+}
+
+.form-input.half-width {
+    width: calc(50% - 6px) !important;
+    flex: none !important;
+    display: inline-block !important;
+    box-sizing: border-box !important;
+    margin-bottom: 0 !important;
+}
+
+/* ==========================================================================
+   7. BOUTIQUE 3-COLUMN FOOTER SYSTEM (CENTERED CARDS)
+   ========================================================================== */
+.boutique-footer {
+    background-color: #f8fafc !important;
+    border-top: 1px solid #e2e8f0 !important;
+    padding: 60px 20px 30px 20px !important;
+    clear: both !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    margin-top: 60px !important;
+}
+
+.footer-container {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 30px !important;
+    justify-content: space-between !important;
+}
+
+.footer-column {
+    flex: 1 !important;
+    min-width: 280px !important;
+    box-sizing: border-box !important;
+}
+
+.footer-heading {
+    color: #232f3e !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    margin-top: 0 !important;
+    margin-bottom: 20px !important;
+    border-bottom: 3px solid #ffa41c !important;
+    padding-bottom: 6px !important;
+    display: inline-block !important;
+}
+
+.policy-item {
+    margin-bottom: 20px !important;
+    text-align: left !important;
+}
+
+.policy-item h4 {
+    margin: 0 0 5px 0 !important;
+    color: #111111 !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+}
+
+.policy-item p {
+    margin: 0 !important;
+    font-size: 13px !important;
+    color: #555555 !important;
+    line-height: 1.6 !important;
+}
+
+/* Center Column Setup (Instagram & Mail Cards) */
+.footer-center-column {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+}
+
+.brand-tagline {
+    font-size: 13px !important;
+    color: #666666 !important;
+    line-height: 1.5 !important;
+    margin-top: 0 !important;
+    margin-bottom: 20px !important;
+    max-width: 300px !important;
+}
+
+/* Instagram Block Setup */
+.instagram-premium-card {
+    display: flex !important;
+    align-items: center !important;
+    background: linear-gradient(45deg, #fdf2f8, #fef2f2) !important;
+    border: 1px solid #fbcfe8 !important;
+    padding: 12px 20px !important;
+    border-radius: 10px !important;
+    text-decoration: none !important;
+    width: 100% !important;
+    max-width: 280px !important;
+    box-sizing: border-box !important;
+    margin-bottom: 15px !important;
+    transition: transform 0.2s ease !important;
+}
+
+.instagram-premium-card:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 12px rgba(219, 39, 119, 0.12) !important;
+}
+
+.insta-icon { font-size: 22px !important; margin-right: 12px !important; }
+.insta-text { display: flex !important; flex-direction: column !important; text-align: left !important; }
+.insta-handle { color: #db2777 !important; font-weight: 700 !important; font-size: 14.5px !important; }
+.insta-sub { color: #777777 !important; font-size: 11px !important; }
+
+/* Email Box Setup */
+.email-support-card {
+    display: flex !important;
+    align-items: center !important;
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    padding: 12px 20px !important;
+    border-radius: 10px !important;
+    width: 100% !important;
+    max-width: 280px !important;
+    box-sizing: border-box;
+}
+
+.email-icon { font-size: 20px !important; margin-right: 12px !important; }
+.email-text { display: flex !important; flex-direction: column !important; text-align: left !important; }
+.email-label { color: #666666 !important; font-size: 11px !important; }
+.email-link { color: #111111 !important; font-weight: 600 !important; font-size: 13px !important; text-decoration: none !important; border-bottom: 1px dashed #ffa41c !important; }
+
+/* Contact Us Inputs Layout */
+.footer-input {
+    width: 100% !important;
+    padding: 10px 12px !important;
+    margin-bottom: 10px !important;
+    border: 1px solid #cccccc !important;
+    border-radius: 6px !important;
+    box-sizing: border-box !important;
+    font-size: 13px !important;
+    background: #ffffff !important;
+    color: #333333 !important;
+    outline: none !important;
+    background-color: #02336b;
+}
+
+.footer-textarea { resize: none !important; }
+
+.footer-submit-btn {
+    background: #ffa41c !important;
+    border: 1px solid #ff8f00 !important;
+    padding: 11px !important;
+    font-weight: bold !important;
+    border-radius: 20px !important;
+    cursor: pointer !important;
+    font-size: 14px !important;
+    width: 100% !important;
+    color: #111111 !important;
+    transition: 0.2s;
+}
+.footer-submit-btn:hover { background: #fa8900 !important; }
+
+.success-toast {
+    display: none;
+    margin-top: 10px !important;
+    padding: 10px !important;
+    background-color: #d1e7dd !important;
+    color: #0f5132 !important;
+    border: 1px solid #badbcc !important;
+    border-radius: 6px !important;
+    font-size: 13px !important;
+    text-align: center;
+    font-weight: bold;
+}
+
+.footer-copyright-strip {
+    text-align: center !important;
+    margin-top: 50px !important;
+    font-size: 13px !important;
+    color: #777777 !important;
+    border-top: 1px solid #e2e8f0 !important;
+    padding-top: 20px !important;
+    background-color: #02336b;
+}
+
+/* ==========================================================================
+   8. RESPONSIVE MEDIA QUERIES (Mobile & Tablet Optimization)
+   ========================================================================== */
+@media (max-width: 992px) {
+    .product-container {
+        grid-template-columns: repeat(2, 1fr); /* Tablets par 2 rows dikhengi */
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-container { flex-direction: column !important; gap: 35px !important; }
+    .footer-center-column { align-items: center !important; text-align: center !important; }
+    .policy-item { text-align: center !important; }
+}
+
+@media (max-width: 576px) {
+    .product-container {
+        grid-template-columns: 1fr; /* Mobile phone par single grid product */
+        gap: 15px;
+        padding: 10px;
+    }
+    .img-container img {
+        height: 320px; /* Mobile par image unchai bilkul sahi set ki hai */
+    }
+}
+
+/* ==========================================================================
+   POP-UP MODALS BACKGROUND STYLING (About & Contact)
+   ========================================================================== */
+.custom-popup-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* Background blur/dark mode */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* Sabse upar dikhega */
+    animation: popupFadeIn 0.3s ease-out;
+}
+
+.popup-modal-content {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 550px;
+    position: relative;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+/* Close Button (X) */
+.popup-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #aaa;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.popup-close-btn:hover {
+    color: #333;
+}
+
+/* Form inputs inside Pop-up */
+.popup-form-input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    outline: none;
+}
+
+.popup-form-input:focus {
+    border-color: #ffa41c;
+}
+
+.popup-submit-btn {
+    background-color: #f0c14b;
+    border: 1px solid #a88734;
+    color: #111;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.2s;
+}
+
+.popup-submit-btn:hover {
+    background-color: #ddb347;
+}
+
+@keyframes popupFadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}

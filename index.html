@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhuvi's Label | Official Store</title>
+    <link rel="stylesheet" href="Designing.css">
+</head>
+<body>
+    <header>
+        <div class="navbar-container">
+            <div class="logo">Bhuvi's Label</div>
+            <nav>
+                <ul class="nav-links">
+    <li><a href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">Home</a></li>
+    <li><a href="https://instagram.com/bhuvihere_" target="_blank">New Arrivals</a></li>
+    <li><a href="#" onclick="openAboutModal(); return false;">About</a></li>
+    <li><a href="#" onclick="openContactModal(); return false;">Contact Us</a></li>
+</ul>
+
+<div id="about-modal" class="custom-popup-modal" style="display: none;">
+    <div class="popup-modal-content">
+        <span class="popup-close-btn" onclick="closeAboutModal()">&times;</span>
+        <h2 style="font-size: 24px; color: #232f3e; margin-bottom: 15px; border-bottom: 2px solid #ffa41c; display: inline-block; padding-bottom: 5px;">ABOUT BHUVI'S LABEL</h2>
+        <p style="font-size: 15px; color: #444; line-height: 1.6; text-align: justify; margin-top: 10px;">
+            Welcome to <strong>Bhuvi's Label</strong> – About Bhuvi Label
+
+At Bhuvi Label, every piece is more than just clothing — it is created with creativity, care, and attention to detail. We believe your outfit should reflect your personality, your style, and your imagination.
+
+Each design is handcrafted with love and carefully customized to match your vision and fit. From selecting fabrics to final finishing touches, every piece is made with dedication so you receive something unique that feels truly yours.
+
+We focus on making customized fashion stylish, personal, and affordable, bringing you quality craftsmanship at one of the most reasonable customization prices.
+
+Our Promise
+
+• Your imagination matters
+• Your comfort and fit matter
+• Handcrafted with care
+• Attention to every small detail
+• Affordable and personalized designs
+• Made specially for you
+
+Customization Section
+
+Turn your ideas into reality with Bhuvi Label. Whether you have a design in mind or want something unique created just for you, we are here to customize outfits that match your style and personality.
+
+"Your vision. Your fit. Your style."
+
+Contact Us
+
+📞 Phone: +91 8890011090
+
+
+We would love to hear from you. For custom orders, queries, or collaborations, feel free to contact us anytime.
+
+
+"Handmade with care, customized with love, designed for your style."
+        </p>
+    </div>
+</div>
+
+<div id="contact-modal" class="custom-popup-modal" style="display: none;">
+    <div class="popup-modal-content" style="max-width: 450px;">
+        <span class="popup-close-btn" onclick="closeContactModal()">&times;</span>
+        <h2 style="font-size: 24px; color: #232f3e; margin-bottom: 15px; border-bottom: 2px solid #ffa41c; display: inline-block; padding-bottom: 5px;">CONTACT US</h2>
+        <p style="font-size: 13px; color: #666; margin-bottom: 15px;">Have questions? Send us a message directly to our official mail!</p>
+        
+        <form id="footer-contact-form" onsubmit="handleContactSubmit(event)">
+            <input type="hidden" name="access_key" value="48f70175-dd0b-4772-a8d3-6abd82165be5">
+            
+            <input type="text" name="name" class="popup-form-input" placeholder="Your Name" required>
+            <input type="email" name="email" class="popup-form-input" placeholder="Your Email Address" required>
+            <textarea name="message" class="popup-form-input" rows="4" placeholder="Type your message here..." style="resize: none;" required></textarea>
+            <button type="submit" id="contact-submit-btn" class="popup-submit-btn">Send Message</button>
+        </form>
+        <div id="contact-success-msg" class="success-toast"></div>
+    </div>
+</div>
+            </nav>
+        </div>
+        <div class="cart-icon" onclick="toggleCart()">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </div>
+    </header>
+
+    <main class="content-wrapper">
+        <section class="hero-section">
+            <div class="welcome-card">
+                <h1>Welcome to Bhuvi's Label</h1>
+                <div class="info-text">
+                    <p>🌸 Fabricating my ideas 🌸</p>
+                    <p>🎀 Handcrafted elegance by @bhuvihere_</p>
+                    <p>📍 Delhi | PAN India Free shipping</p>
+                    <p>📩 Orders via DM 💸 Affordable</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="products-section">
+            <h2 class="section-title">Our Products</h2>
+            <div class="product-container">
+                
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product1(389).jpg.jpeg" alt="Product 1">
+                    </div>
+                    <h3>Handmade soft shimmer Backless chatpata top</h3>
+                    <p class="price">₹389</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Handmade soft shimmer Backless top', 389)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Handmade soft shimmer Backless top', 389)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product2(489).jpg.jpeg" alt="Product 2">
+                    </div>
+                    <h3>Handmade Beach One Piece</h3>
+                    <p class="price">₹489</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Handmade Beach One Piece', 489)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Handmade Beach One Piece', 489)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product3(689).jpeg" alt="Product 3">
+                    </div>
+                    <h3>Handmade Beach One Piece</h3>
+                    <p class="price">₹689</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Handmade Beach One Piece (689)', 689)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Handmade Beach One Piece (689)', 689)">Buy Now</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product4(419).jpeg" alt="Product 4">
+                    </div>
+                    <h3>Cotton tie up top</h3>
+                    <p class="price">₹419</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Cotton tie up top', 419)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Cotton tie up top', 419)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product5(589).jpeg" alt="Product 5">
+                    </div>
+                    <h3>Soft organza embroidered kurti</h3>
+                    <p class="price">₹589</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Soft organza embroidered kurti', 589)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Soft organza embroidered kurti', 589)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product6(539).jpeg" alt="Product 6">
+                    </div>
+                    <h3>Pure cotton Corset Top</h3>
+                    <p class="price">₹539</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Pure cotton Corset Top', 539)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Pure cotton Corset Top', 539)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product7(799).jpeg" alt="Product 7">
+                    </div>
+                    <h3>Peplum top</h3>
+                    <p class="price">₹799</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Peplum top', 799)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Peplum top', 799)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product8(389).jpeg" alt="Product 8">
+                    </div>
+                    <h3>Fairytail top</h3>
+                    <p class="price">₹389</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Fairytail top', 389)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Fairytail top', 389)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product9(539).jpeg" alt="Product 9">
+                    </div>
+                    <h3>Bow neck top</h3>
+                    <p class="price">₹539</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Bow neck top', 539)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Bow neck top', 539)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product10(439).jpeg" alt="Product 10">
+                    </div>
+                    <h3>Marble print Halterneck top</h3>
+                    <p class="price">₹439</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Marble print Halterneck top', 439)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Marble print Halterneck top', 439)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product11(489).jpeg" alt="Product 11">
+                    </div>
+                    <h3>Halterneck top</h3>
+                    <p class="price">₹489</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Halterneck top', 489)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Halterneck top', 489)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product12(319).jpeg" alt="Product 12">
+                    </div>
+                    <h3>Emerald Green Halterneck</h3>
+                    <p class="price">₹319</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Emerald Green Halterneck', 319)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Emerald Green Halterneck', 319)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product13(419).jpeg" alt="Product 13">
+                    </div>
+                    <h3>Blackless floral top</h3>
+                    <p class="price">₹419</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Blackless floral top', 419)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Blackless floral top', 419)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product14(389).jpeg" alt="Product 14">
+                    </div>
+                    <h3>Floral top</h3>
+                    <p class="price">₹389</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Floral top', 389)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Floral top', 389)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product15(480).jpeg" alt="Product 15">
+                    </div>
+                    <h3>Handmade bag</h3>
+                    <p class="price">₹489</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Handmade bag', 489)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Handmade bag', 489)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product16(319).jpeg" alt="Product 16">
+                    </div>
+                    <h3>Bandhni tie up top</h3>
+                    <p class="price">₹319</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Bandhni tie up top', 319)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Bandhni tie up top', 319)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product17(439).jpeg" alt="Product 17">
+                    </div>
+                    <h3>Halterneck top</h3>
+                    <p class="price">₹439</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Halterneck top', 439)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Halterneck top', 439)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product18(549).jpeg" alt="Product 18">
+                    </div>
+                    <h3>Bandhani peplum camisole top</h3>
+                    <p class="price">₹549</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Bandhani peplum camisole top', 549)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Bandhani peplum camisole top', 549)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product19(539).jpeg" alt="Product 19">
+                    </div>
+                    <h3>Cotton corset top</h3>
+                    <p class="price">₹539</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Cotton corset top', 539)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Cotton corset top', 539)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product20(539).jpeg" alt="Product 20">
+                    </div>
+                    <h3>Helterneck top</h3>
+                    <p class="price">₹539</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Helterneck top', 539)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Helterneck top', 539)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product21(489).jpeg" alt="Product 21">
+                    </div>
+                    <h3>Backless top</h3>
+                    <p class="price">₹489</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Backless top', 489)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Backless top', 489)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product22(489).jpeg" alt="Product 22">
+                    </div>
+                    <h3>Helterneck top</h3>
+                    <p class="price">₹489</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Helterneck top (489)', 489)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Helterneck top (489)', 489)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product23(519).jpeg" alt="Product 23">
+                    </div>
+                    <h3>Banaras short kurti</h3>
+                    <p class="price">₹519</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Banaras short kurti', 519)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Banaras short kurti', 519)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product24(489).jpeg" alt="Product 24">
+                    </div>
+                    <h3>Handmade floral one piece</h3>
+                    <p class="price">₹489</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Handmade floral one piece', 489)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Handmade floral one piece', 489)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product25(589).jpeg" alt="Product 25">
+                    </div>
+                    <h3>Halterneck top</h3>
+                    <p class="price">₹589</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Halterneck top (589)', 589)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Halterneck top (589)', 589)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product26(419).jpeg" alt="Product 26">
+                    </div>
+                    <h3>Cotton tie up top</h3>
+                    <p class="price">₹419</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Cotton tie up top (419)', 419)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Cotton tie up top (419)', 419)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product27(439).jpeg" alt="Product 27">
+                    </div>
+                    <h3>Helterneck top</h3>
+                    <p class="price">₹439</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Helterneck top (439)', 439)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Helterneck top (439)', 439)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product30(589).jpeg" alt="Product 30">
+                    </div>
+                    <h3>Desi handmade kurti</h3>
+                    <p class="price">₹589</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Desi handmade kurti', 589)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Desi handmade kurti', 589)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product31(589).jpeg" alt="Product 31">
+                    </div>
+                    <h3>Handmade tie up top</h3>
+                    <p class="price">₹589</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Handmade tie up top', 589)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Handmade tie up top', 589)">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="image/product32(589).jpeg" alt="Product 32">
+                    </div>
+                    <h3>Helterneck top</h3>
+                    <p class="price">₹589</p>
+                    <div class="product-buttons">
+                        <button class="btn-add-to-cart" onclick="addToCart('Helterneck top (32)', 589)">Add to Cart</button>
+                        <button class="btn-buy-now" onclick="buyNow('Helterneck top (32)', 589)">Buy Now</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button onclick="toggleCart()" class="close-btn">✖</button>
+        </div>
+        <div id="cart-items"></div>
+        <div class="cart-footer">
+            <h3>Total: ₹<span id="cart-total-price">0</span></h3>
+            <button class="checkout-btn" onclick="openCheckoutModal()">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <div id="order-modal" class="modal" style="display: none;">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeCheckoutModal()">&times;</span>
+        
+        <div id="form-section">
+            <h3>Delivery Details</h3>
+            <form id="order-form" onsubmit="handleOrderSubmit(event)">
+                <input type="text" class="form-input" placeholder="Your Name" required>
+                <input type="text" class="form-input" placeholder="Phone Number" required>
+                <input type="text" class="form-input" placeholder="Flat, House no., Building" required>
+                <input type="text" class="form-input" placeholder="City" required>
+                <input type="text" class="form-input" placeholder="Pincode" required>
+                <button type="submit" class="checkout-btn" style="margin-top: 10px;">Proceed to Payment</button>
+            </form>
+        </div>
+
+        <div id="payment-section" style="display: none;">
+            <h3>Scan & Pay</h3>
+            <p style="font-size: 20px; font-weight: bold; color: #B12704; margin: 10px 0;" id="modal-amount">₹0</p>
+            
+            <img src="image/paymnt.jpg" alt="QR Code" style="width: 200px; height: 200px; margin: 15px auto; display: block;">
+            
+            <p style="font-size: 13px; color: #555;">Scan the QR code via UPI app and click confirm.</p>
+            <button onclick="confirmOrder('UPI QR')" class="checkout-btn" style="background: #ffa41c; border-color: #ff8f00; margin-top: 15px;">Confirm Payment</button>
+        </div>
+    </div>
+</div>
+
+    <footer class="boutique-footer">
+        <div class="footer-container">
+            
+            <div class="footer-column">
+                <h3 class="footer-heading">Our Policies</h3>
+                <div class="policy-item">
+                    <h4>📦 Shipping & Delivery Policy</h4>
+                    <p>We offer PAN India free shipping on all orders. Orders are dispatched within 1-2 business days. Delivery usually takes 5 to 7 working days.</p>
+                </div>
+                <div class="policy-item">
+                    <h4> Refund & Cancellation Policy</h4>
+                    <p>Cancellations accepted within 2 hours. We offer 7-day replacement/exchange if you receive damaged or wrong items (Unboxing video required).</p>
+                </div>
+            </div>
+
+            <div class="footer-column footer-center-column">
+                <h3 class="footer-heading">Connect With Us</h3>
+                <p class="brand-tagline">Join the Bhuvi's Label family on social media for exclusive drops and styling tips!</p>
+                
+                <a href="https://instagram.com/bhuvihere_" target="_blank" class="instagram-premium-card">
+                    <span class="insta-icon">📸</span>
+                    <div class="insta-text">
+                        <span class="insta-handle">Instagram</span>
+                        <span class="insta-sub">@bhuvihere_</span>
+                    </div>
+                </a>
+
+                <div class="email-support-card">
+                    <span class="email-icon">✉️</span>
+                    <div class="email-text">
+                        <span class="email-label">Contact us at:</span>
+                        <a href="mailto:bhuviverma809@gmail.com" class="email-link">bhuviverma809@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="footer-heading">Contact Us</h3>
+                <p style="margin: 0 0 15px 0; font-size: 13px; color: #64748b; text-align: left;">Have questions? Send us a message directly!</p>
+                
+                <form id="footer-contact-form" onsubmit="handleContactSubmit(event)">
+                    <input type="hidden" name="access_key" value="48f70175-dd0b-4772-a8d3-6abd82165be5">
+
+                    <input type="text" id="contact-name" name="name" placeholder="Your Name" required class="footer-input">
+                    <input type="email" id="contact-email" name="email" placeholder="Your Email Address" required class="footer-input">
+                    <textarea id="contact-message" name="message" placeholder="Type your message here..." rows="3" required class="footer-input footer-textarea"></textarea>
+                    
+                    <button type="submit" id="contact-submit-btn" class="footer-submit-btn">Send Message</button>
+                </form>
+                <div id="contact-success-msg" class="success-toast">Message sent successfully!</div>
+            </div>
+
+        </div>
+
+        <div class="footer-copyright-strip">
+            © 2026 <strong>Bhuvi's Label</strong>. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
